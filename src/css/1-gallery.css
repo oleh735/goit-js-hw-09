@@ -1,0 +1,44 @@
+/* *,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+} */
+
+li {
+  list-style: none;
+}
+
+.gallery {
+  padding: 0;
+  margin: 0;
+  background: #fff;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+  text-align: center;
+}
+
+.gallery-image {
+  width: 360px;
+  height: 200px;
+  transition:
+    width 200ms ease-in-out,
+    height 200ms ease-in-out;
+}
+
+.gallery-image:hover,
+.gallery-image:focus {
+  width: 376px;
+  height: 208px;
+}
+
+.goverlay {
+  background: rgba(46, 47, 66, 0.8) !important;
+}
