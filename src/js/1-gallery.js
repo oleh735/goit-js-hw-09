@@ -72,7 +72,7 @@ const gallery = document.querySelector('.gallery');
 const imagesMarkup = images
   .map(({ preview, original, description }) => {
     return `<li class="gallery-item">
-  <a class="gallery-link" href="${original}" data-glightbox="data-title: ${description}">
+  <a class="gallery-link" href="${original}" data-description="${description}">
     <img
       class="gallery-image"
       src="${preview}"
